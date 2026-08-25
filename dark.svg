@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="586" viewBox="0 0 1180 586">
+<defs>
+  <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#38BDF8">
+      <animate attributeName="stop-color" values="#38BDF8;#22D3EE;#60A5FA;#38BDF8" dur="8s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="100%" stop-color="#22D3EE">
+      <animate attributeName="stop-color" values="#22D3EE;#60A5FA;#38BDF8;#22D3EE" dur="8s" repeatCount="indefinite"/>
+    </stop>
+  </linearGradient>
+  <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#22C55E"/>
+    <stop offset="50%" stop-color="#10B981"/>
+    <stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+  <radialGradient id="bgGlow" cx="30%" cy="20%" r="80%">
+    <stop offset="0%" stop-color="#0B1120"/>
+    <stop offset="100%" stop-color="#050816"/>
+  </radialGradient>
+  <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#22C55E" stop-opacity="0"/>
+    <stop offset="45%" stop-color="#22C55E" stop-opacity="0.06"/>
+    <stop offset="50%" stop-color="#86EFAC" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#22C55E" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#7DD3FC" opacity="0.05"/>
+</pattern>
+  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="blur"/>
+  <feMerge>
+    <feMergeNode in="blur"/>
+    <feMergeNode in="SourceGraphic"/>
+  </feMerge>
+</filter>
+  <mask id="revealMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1180" height="620">
+  <rect x="0" y="0" width="1180" height="0" fill="#fff">
+    <animate attributeName="height" from="0" to="560" dur="2.6s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  </rect>
+</mask>
+</defs>
+
+<rect width="1180" height="586" rx="18" fill="url(#bgGlow)"/>
+<rect width="1180" height="586" rx="18" fill="url(#scanlines)"/>
+
+<g id="titlebar">
+  <rect x="3" y="3" width="1174" height="34" rx="16" fill="#0B1120" fill-opacity="0.85"/>
+  <circle cx="24" cy="20" r="5" fill="#EF4444"><animate attributeName="opacity" values="1;0.55;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="42" cy="20" r="5" fill="#F59E0B"><animate attributeName="opacity" values="1;0.55;1" dur="4s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="60" cy="20" r="5" fill="#10B981"><animate attributeName="opacity" values="1;0.55;1" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <text x="590" y="25" text-anchor="middle" class="term-label">satwik@38 ~ % ./profile.sh --live</text>
+  <circle cx="1070" cy="20" r="4" fill="#F87171">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1080" y="24" class="scan-label">SCANNING</text>
+</g>
+
+<g transform="translate(0,44)">
+  <rect x="14" y="18" width="488" height="490" rx="14" fill="#0B1120" fill-opacity="0.35" stroke="url(#borderGrad)" stroke-width="1" opacity="0.35"/>
+  <rect x="508" y="8" width="655" height="518" rx="14" fill="#0B1120" fill-opacity="0.35" stroke="url(#borderGrad)" stroke-width="1" opacity="0.35"/>
+  <text x="30" y="14" class="panel-title-blue">VISUAL.MAP</text>
+  <text x="524" y="6" class="panel-title">SYSTEM.INFO</text>
+
+  <g mask="url(#revealMask)">
+  <text x="30" y="0" class="ascii">
+  
+<tspan x="25" y="40.00" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="47.55" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="55.10" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="62.65" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="70.20" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="77.75" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="85.30" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sssssssssssssssssssssssssseeseesseessssssssssssesssssssssssssssssssssssssssssssssssssssoosss</tspan>
+<tspan x="25" y="92.85" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eeeeseeseeseeeeseemeemmemmnnmn88meeeeeeeemeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeessssssssssssss</tspan>
+<tspan x="25" y="100.40" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eeeeeeennnmeeeemnmnenn8n@8n8n8@@8nmmmn@@@%@neeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeessssss</tspan>
+<tspan x="25" y="107.95" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eennn88%%@@nnn8n88mn8nn8@@@8n8@88nmmmeemmm88nnmeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</tspan>
+<tspan x="25" y="115.50" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">nn888@%@@%888nnnnmemn8mnmnnmmmmnn88mnnnnneesseemn8neeeeeeeeeeeeeeeeeeeeeeeeeeeeemeeeeeeeeeee</tspan>
+<tspan x="25" y="123.05" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%@8888mn8888nmnnn@n88@8n88mnnmmmn8nn88%%8nmmmeesseeseemmmmmmeeeeeeeeeemmnmemeeemeeeeeeeeeeee</tspan>
+<tspan x="25" y="130.60" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@nnnnmnn88@88@@888m8@@8nm88888n8m88mn88meeeeeesossoseessosmnmmmmn8nn8@@%%%%@@8meeeeeseeeeeee</tspan>
+<tspan x="25" y="138.15" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@8@%8n88@@8888@8n8@888%%###%#%@@nn8nnnmnn8@@%#%8nnmmmmmmnmememmn8nn8%@@%8@%%%@8nnmmmeemmmnmm</tspan>
+<tspan x="25" y="145.70" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">888nnnmnmmnnn8@88@@%*++****@88nm88@888%==~~~~~-:::~*@8n8n8@%@menn@%%88@@%#@@%%8emnnen8eemnmm</tspan>
+<tspan x="25" y="153.25" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">888meeenmsssm88@@8m8@@@@8n88@n8%@m@@%+~~=~~~=~-:.....:~%8enn%%@#@@%@@%%8@8memeeesmnnessssemn</tspan>
+<tspan x="25" y="160.80" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%%@@8n8@@@88@@%@@@@@@88888@88ennnen@=----:-:.....  . ...:#888%%@nmnneeesssmmeeennmnmmneen8%@</tspan>
+<tspan x="25" y="168.35" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#%%%@%%%%%%###%%%%@@%%@@%%%#@m@@%n@*--:.:~+*%%%%#++~:.  .8m8nnneeesssosos8mmnen88em8n8n%****</tspan>
+<tspan x="25" y="175.90" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@%@@@8@@8@%%%%%%%%%%@%@@8@8ns888mm%::--*mo@%#@ooooen=.=%e8*+#@meeessmmesesoosssesmemnn8%**@</tspan>
+<tspan x="25" y="183.45" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#%**#*+===~~~~~==+**#*%@nns%8sseesse=~+#8eooo8@@8@oem*+@@88@88@888%@8mnmem88m8mnmnemmm8mn88n</tspan>
+<tspan x="25" y="191.00" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#**+~-::::::::::..-%nommnnnno#oooose%+#esm##+-=%m#===+%@n88nnmmemmmn8nnmn@@nn@@88@@@%##8mnnn</tspan>
+<tspan x="25" y="198.55" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">8#=-::::::::::::+@mesemnnnm8o%mees8mmm8s@8em888e%8%%#nn8%#*%@mmmmsem8@n8%#@8@@888888@@%*@@%n</tspan>
+<tspan x="25" y="206.10" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">##*=+-=~-~=++#@@nm@8nnmeeeeem8nnnn@mssme8%n#88@#m%ss@@m%%%@8nmmmn8meen@@@nnn88n8@8nn%%#@8@@@</tspan>
+<tspan x="25" y="213.65" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">mmmmsmmnnnmmesesmmn8nmsssssseemem8%@os8memn##n8#@%%#8mn8mmmnnmmmn%oeosesssmnn@%%%%%%%##%%##%</tspan>
+<tspan x="25" y="221.20" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">mmmemnnnnnnmme%8eemmemmmmmesosenn@%%8nnnmmn%%nsmmn++%nosssn8mseenn8mo88oosen88%%#===%#**#%*#</tspan>
+<tspan x="25" y="228.75" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sseeessseemmnn%@888nmnnnmnnnmmmn8@8nmmmmnmmesooemmn88eemmm@8@nemnnn88nmemnmen8@@@@##%@88@n88</tspan>
+<tspan x="25" y="236.30" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@%%%%%%@%%@#8e8888n8nnmmmnnnnmnneeemesem8@@8mmn8n8@8nnnnmn%%@%@8@8%#nm@%%#+#@%*******+@@@mn</tspan>
+<tspan x="25" y="243.85" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">88@@%%#%*+=#%o#n8mn@@@@@%%%%@@88@@%8e#sssmn8%***%%ns8@@%%88@%@@%%@#*8n8**++*#88%%*%%@mnn%*8@</tspan>
+<tspan x="25" y="251.40" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meeessmmmn88omn@*e*=+*==*##****%8ons:@mosssen8888n8n@e8%#@8%88n888%*%%#%%@8nnnnn8888888@%888</tspan>
+<tspan x="25" y="258.95" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">8888n88n88m8#*@nooo%##@es%*%e#*=--:--onssssemmnnmm+s+sn8m@nn@%8n@8n@@%%++**%%8%###*%%%%##%##</tspan>
+<tspan x="25" y="266.50" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">mmmn888@@%n8@=+8msosmmo@8#s*~-==~=~~=~messsemmeem@8s**+=*me#mmm@*@%%%@@*+++%8mn%#%@%%#%@@%==</tspan>
+<tspan x="25" y="274.05" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">emmmmemesoseosoesseeomo+~--==*+-==~==+~oosseessen8o*+***+++*n8emmo8n@8nmn8%m*oe%@%##*+++=**=</tspan>
+<tspan x="25" y="281.60" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ossesssssoso8ssoooe%*=:~~~=+*o~-+~-=--=*e#@8@8@#e+**=++++o*+=+s%seemnsooo@n%oem%%@@%%8eensom</tspan>
+<tspan x="25" y="289.15" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">oosessseeso8ssss8o#+***+==+oo*~=*~=++omnmssm%ns*onmo+++=+****+=~*me@8@8n%om#8%%m@@@#@mmeeesm</tspan>
+<tspan x="25" y="296.70" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sessseseeseseeess%+***+**+*oo+~**~+=+ssssso*soemmsoooo*+=****=~=+~+8nmen#**%smnmmm@@enmmesen</tspan>
+<tspan x="25" y="304.25" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ssesssemmmmeenmm8o+***o**o*s*=+o+~*==+oooso***soo+***+=+++***++o*+**88mn%%**%mm8nsseemmnesmm</tspan>
+<tspan x="25" y="311.80" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ssssemeeeeemnm8%=oo****ooooo++o*~+*+=***ooo++*o+=+**===+++***+oo*o***8mm@@@@8essesem8@8mnnem</tspan>
+<tspan x="25" y="319.35" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">seeeeeesseemeeo+=+*oossooo*==oo*=**+=*o****==++~+**==+++++*o+=oooo*o*mnennmssssessnmeesseeem</tspan>
+<tspan x="25" y="326.90" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sememmmnnmmmsm@~+==+oosems==*oo++**+=*oo*o*==+++**++*+++++**~+eeso*oso8mn8nemsssseesessoo888</tspan>
+<tspan x="25" y="334.45" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">seeeeemmeeesoooooooo****se**o*+++oo*=*oo*o*==*sooo+=~~~=~+==~omso**sos=eemmeeessenmsemn@@@@@</tspan>
+<tspan x="25" y="342.00" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">seeeeeemso8ooo@oooseeesooeo**++*+o*+++ooos*++oo*+*+~~~===++*oseso*oses*~%ssmesmmmmeeee888nmm</tspan>
+<tspan x="25" y="349.55" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eemmmsomm8omeso**osoooeeeeo******s*+++ooos*==o**o*+~=++++***omnmesoeo**sseoeoenmmm8nnm8nneo@</tspan>
+<tspan x="25" y="357.10" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eseeessnnssesmooo*+*osemmeso*o*oso****oo*o+=+*ooo*=~****oo*os%#meosssesnnmeesssssseee@8nnn8n</tspan>
+<tspan x="25" y="364.65" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eeeemmoennesesnsooemeoennnsoo**ooo****osss+==***+++*soosssseenmmsemmmesom%%nmssseo8ooosmmn8n</tspan>
+<tspan x="25" y="372.20" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eeemnnn888nn%8oesssoosesn@eoo**oo*+***ooss+=+**=+o+*oooooose#noseeesso**#888emsoseeesoo8osen</tspan>
+<tspan x="25" y="379.75" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eemmeemnn8@n8%+*oosemeeee8soooooo****ooooo+++*++oo+*oossoosen#esessessessm@8nnn@@@88mso8oooe</tspan>
+<tspan x="25" y="387.30" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">eemmmsseemnns*+*oosssee#enosooooo**ooossso+++**ooo*osoooosem%%#nmessoooo*88mmmmn@nmmmees88@8</tspan>
+<tspan x="25" y="394.85" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">emmemmme8@8e8*o**oosemm88m*soooooooooooo*o=~=+++*++**oooosenm@meesssoooss#@88n88n%88nn8nms88</tspan>
+<tspan x="25" y="402.40" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">mmnnmmmne8%%noo*o*ooss%mms*so*oooossssssso==+**+++*****osmmmsemeoooooosssemn8mnn8n@@n8nneemm</tspan>
+<tspan x="25" y="409.95" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@8n8n8mmeoom**+--~+*onmoo+oooo*oooooososo=+*****ooooooemmem%m8meso***oo**smmm8nnnnnmmmn88ms</tspan>
+<tspan x="25" y="417.50" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">##@@8@nn8mmem++==~~~=+*%@o+ooo*oossssssss*=*osssooooseemmsomnsoeesso**+**meseeeemmm8nnnmmsee</tspan>
+<tspan x="25" y="425.05" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*#@88%@%%%@@+so+=+**oeen8m+os**oosseeeeseo*o**+ossossemes*seno%sso**+*oososssssomsnnmneoenee</tspan>
+<tspan x="25" y="432.60" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="440.15" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="447.70" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="455.25" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="462.80" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="470.35" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+<tspan x="25" y="477.90" textLength="455" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                                            </tspan>
+  </text>
+  </g>
+
+<clipPath id="lc0"><rect x="500" y="26.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="0.75s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc0)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="42" class="head">satwik@38</tspan><tspan class="cc"> -——————————————————————————————————————————-—-</tspan></text></g>
+<clipPath id="lc1"><rect x="500" y="48.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="0.86s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc1)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="64" class="cc">. </tspan><tspan class="key">Subject</tspan><tspan class="cc">: ................ </tspan><tspan class="value">Satwik</tspan></text></g>
+<clipPath id="lc2"><rect x="500" y="70.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="0.97s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc2)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="86" class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc">: ................... </tspan><tspan class="value">Full Stack Developer · CSE Student</tspan></text></g>
+<clipPath id="lc3"><rect x="500" y="92.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.08s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc3)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="108" class="cc">. </tspan></text></g>
+<clipPath id="lc4"><rect x="500" y="114.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.19s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc4)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="130" class="cc">. </tspan><tspan class="key">Education</tspan><tspan class="cc">: .............. </tspan><tspan class="value">B.Tech CSE (2023–2027)</tspan></text></g>
+<clipPath id="lc5"><rect x="500" y="136.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.30s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc5)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="152" class="cc">. </tspan><tspan class="key">Status</tspan><tspan class="cc">: ................. </tspan><tspan class="value">Building · Learning · Shipping</tspan></text></g>
+<clipPath id="lc6"><rect x="500" y="158.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.41s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc6)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="174" class="cc">. </tspan><tspan class="key">ToolChain</tspan><tspan class="cc">: .............. </tspan><tspan class="value">Python · Java · JavaScript</tspan></text></g>
+<clipPath id="lc7"><rect x="500" y="180.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.52s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc7)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="196" class="cc">. </tspan></text></g>
+<clipPath id="lc8"><rect x="500" y="202.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.63s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc8)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="218" class="cc">. </tspan><tspan class="key">Core</tspan><tspan class="cc">.Lang</tspan><tspan class="cc">: .......... </tspan><tspan class="value">Python, Java, JavaScript, SQL</tspan></text></g>
+<clipPath id="lc9"><rect x="500" y="224.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.74s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc9)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="240" class="cc">. </tspan><tspan class="key">Core</tspan><tspan class="cc">.Frontend</tspan><tspan class="cc">: .......... </tspan><tspan class="value">HTML, CSS, JavaScript, React.js</tspan></text></g>
+<clipPath id="lc10"><rect x="500" y="246.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.85s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc10)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="262" class="cc">. </tspan><tspan class="key">Core</tspan><tspan class="cc">.Backend</tspan><tspan class="cc">: .......... </tspan><tspan class="value">Node.js, REST APIs</tspan></text></g>
+<clipPath id="lc11"><rect x="500" y="268.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="1.96s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc11)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="284" class="cc">. </tspan><tspan class="key">Core</tspan><tspan class="cc">.Database</tspan><tspan class="cc">: .......... </tspan><tspan class="value">MySQL</tspan></text></g>
+<clipPath id="lc12"><rect x="500" y="290.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.07s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc12)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="306" class="cc">. </tspan><tspan class="key">Core</tspan><tspan class="cc">.Infra</tspan><tspan class="cc">: .......... </tspan><tspan class="value">Git, GitHub Actions, VS Code</tspan></text></g>
+<clipPath id="lc13"><rect x="500" y="312.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.18s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc13)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="328" class="cc">. </tspan></text></g>
+<clipPath id="lc14"><rect x="500" y="334.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.29s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc14)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="350" class="accent">- Contact</tspan><tspan class="cc"> -————————————————————————————————————————————-—-</tspan></text></g>
+<clipPath id="lc15"><rect x="500" y="356.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.40s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc15)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="372" class="cc">. </tspan></text></g>
+<clipPath id="lc16"><rect x="500" y="378.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.51s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc16)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="394" class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="cc">: .............. </tspan><tspan class="value">satwiktambewagh4@gmail.com</tspan></text></g>
+<clipPath id="lc17"><rect x="500" y="400.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.62s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc17)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="416" class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="cc">: .............. </tspan><tspan class="value">satwik-tambewagh</tspan></text></g>
+<clipPath id="lc18"><rect x="500" y="422.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.73s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc18)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="438" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="cc">: .............. </tspan><tspan class="value">satwik38</tspan></text></g>
+<clipPath id="lc19"><rect x="500" y="444.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.84s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc19)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="460" class="cc">. </tspan></text></g>
+<clipPath id="lc20"><rect x="500" y="466.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="2.95s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc20)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="482" class="accent">- Live Stats</tspan><tspan class="cc"> -————————————————————————————————————————————-—-</tspan></text></g>
+<clipPath id="lc21"><rect x="500" y="488.00" width="0" height="24"><animate attributeName="width" from="0" to="690" dur="0.38s" begin="3.06s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#lc21)"><text x="520" y="0" fill="#dbeafe"><tspan x="520" y="504" class="cc">. </tspan><tspan class="value">See live GitHub stats badges below in README</tspan></text></g>
+
+  <rect x="522" y="491.0" width="9" height="16" class="cursor-blink" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0;1;0;1;0" keyTimes="0;0.01;0.02;0.3;0.5;0.7;0.85;1" dur="1.4s" begin="3.66s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<rect x="0" y="-70" width="1180" height="70" fill="url(#scanGrad)" opacity="0.7" style="mix-blend-mode:screen">
+  <animateTransform attributeName="transform" type="translate" from="0 -70" to="0 630" dur="4.2s" repeatCount="indefinite"/>
+</rect>
+
+<rect x="3" y="3" width="1174" height="580" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="2" opacity="0.8">
+  <animate attributeName="opacity" values="0.5;0.95;0.5" dur="3.2s" repeatCount="indefinite"/>
+</rect>
+</svg>
