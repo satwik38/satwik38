@@ -4,9 +4,9 @@
 
 <a href="https://github.com/satwik38">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satwik38/satwik/main/dark.svg?v=25">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satwik38/satwik/main/light.svg?v=25">
-    <img alt="Satwik — Terminal Banner" src="https://raw.githubusercontent.com/satwik38/satwik/main/dark.svg?v=25" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satwik38/satwik38/main/dark.svg?v=25">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satwik38/satwik38/main/light.svg?v=25">
+    <img alt="Satwik — Terminal Banner" src="https://raw.githubusercontent.com/satwik38/satwik38/main/dark.svg?v=25" width="100%">
   </picture>
 </a>
 
@@ -71,7 +71,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/satwik38/satwik/main/github-jet.svg?v=25" alt="Contribution Heatmap — Jet Arcade" width="100%" />
+  <img src="https://raw.githubusercontent.com/satwik38/satwik38/main/github-jet.svg?v=25" alt="Contribution Heatmap — Jet Arcade" width="100%" />
 </p>
 
 <!-- ─── CURRENTLY ──────────────────────────────────────────────── -->
@@ -122,6 +122,6 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/satwik38/satwik/main/github-jet.svg?v=25" width="0" height="0" alt="pixel" />
+  <img src="https://raw.githubusercontent.com/satwik38/satwik38/main/github-jet.svg?v=25" width="0" height="0" alt="pixel" />
   <sub>built with <code>build.py</code> &amp; a lot of <code>git push --force</code></sub>
 </p>
